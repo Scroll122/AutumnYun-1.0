@@ -7,7 +7,7 @@ using System.Linq;
 using System.Text.Json;
 using System.Windows.Forms;
 using Microsoft.Data.Sqlite;
-
+using Timer = System.Windows.Forms.Timer;
 namespace AutumnYun
 {
     public enum GameScreen { MainMenu, Settings, CreateWorld, Playing }
